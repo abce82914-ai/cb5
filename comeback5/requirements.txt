@@ -1,6 +1,5 @@
-flask
-deepface
-opencv-python-headless
-numpy
-gunicorn
-pillow
+Flask==3.0.3
+deepface==0.0.93
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+pillow==10.4.0
